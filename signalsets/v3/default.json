@@ -396,6 +396,10 @@
   "signals": [
     {"id": "EQUINOX_BAT_THERMAL", "path": "Engine", "fmt": { "len": 16, "max": 131070, "mul": 2, "unit": "seconds" }, "name": "Battery thermal conditioning inactive time"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2810"}, "freq": 1,
+  "signals": [
+    {"id": "EQUINOX_THROTTLE_POS_CALC_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position calculated"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "30AD"}, "freq": 5, "filter": { "to": 2024 },
   "signals": [
     {"id": "EQUINOX_CHARGE_AIR_COOLER_T_SNS_1", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge air cooler temperature sensor 1"}
