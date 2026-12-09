@@ -4,5 +4,5 @@ test_cases:
     EQUINOX_THROTTLE_POS_CALC_V2: 0
   response: '7E80462281000'
 - expected_values:
-    EQUINOX_THROTTLE_POS_CALC_V2: 21.96078
-  response: '7E80462281038'
+    EQUINOX_THROTTLE_POS_CALC_V2: 28.23529
+  response: '7E80462281048'
