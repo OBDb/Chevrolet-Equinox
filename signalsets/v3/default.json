@@ -396,7 +396,7 @@
   "signals": [
     {"id": "EQUINOX_BAT_THERMAL", "path": "Engine", "fmt": { "len": 16, "max": 131070, "mul": 2, "unit": "seconds" }, "name": "Battery thermal conditioning inactive time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2810"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2810"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
     {"id": "EQUINOX_THROTTLE_POS_CALC_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position calculated"}
   ]},
