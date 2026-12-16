@@ -1,8 +1,8 @@
 command_id: 7E2.7EA.22295A|fc=1,f=-2024
 test_cases:
 - expected_values:
-    EQUINOX_TF_T_FLTED: 9
-  response: 7EA0462295A31
+    EQUINOX_TF_T_FLTED: 6
+  response: 7EA0462295A2E
 - expected_values:
     EQUINOX_TF_T_FLTED: 83
   response: 7EA0462295A7B
