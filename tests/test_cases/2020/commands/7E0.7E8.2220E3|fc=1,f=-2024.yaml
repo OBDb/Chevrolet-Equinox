@@ -4,8 +4,8 @@ test_cases:
     EQUINOX_BP_ACT: 0
   response: 7E8056220E30000
 - expected_values:
-    EQUINOX_BP_ACT: 2.47
-  response: 7E8056220E300F7
+    EQUINOX_BP_ACT: 2.54
+  response: 7E8056220E300FE
 - expected_values:
-    EQUINOX_BP_ACT: 24.16
-  response: 7E8056220E30970
+    EQUINOX_BP_ACT: 38.92
+  response: 7E8056220E30F34
