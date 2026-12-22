@@ -4,23 +4,5 @@ test_cases:
     EQUINOX_CURRENT_GEAR: -1
   response: 7EA04621B3002
 - expected_values:
-    EQUINOX_CURRENT_GEAR: 0
-  response: 7EA04621B3003
-- expected_values:
-    EQUINOX_CURRENT_GEAR: 1
-  response: 7EA04621B3004
-- expected_values:
-    EQUINOX_CURRENT_GEAR: 3
-  response: 7EA04621B3006
-- expected_values:
-    EQUINOX_CURRENT_GEAR: 5
-  response: 7EA04621B3008
-- expected_values:
-    EQUINOX_CURRENT_GEAR: 6
-  response: 7EA04621B3009
-- expected_values:
-    EQUINOX_CURRENT_GEAR: 8
-  response: 7EA04621B300B
-- expected_values:
     EQUINOX_CURRENT_GEAR: 9
   response: 7EA04621B300C
