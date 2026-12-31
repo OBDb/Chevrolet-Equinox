@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EQUINOX_EOT_CALC: 33
   response: '7E80462115449'
+- expected_values:
+    EQUINOX_EOT_CALC: 42
+  response: '7E80462115452'

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EQUINOX_COOLING_FAN_MOTOR_CMD: 0
   response: 7E8046213AF00
+- expected_values:
+    EQUINOX_COOLING_FAN_MOTOR_CMD: 7.84314
+  response: 7E8046213AF14

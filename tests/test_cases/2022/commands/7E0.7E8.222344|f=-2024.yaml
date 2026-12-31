@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EQUINOX_EOP_ABS: 300
   response: 7E8046223444B
+- expected_values:
+    EQUINOX_EOP_ABS: 328
+  response: '7E80462234452'
