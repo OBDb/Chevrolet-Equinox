@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EQUINOX_EOP_CALC: 0
   response: 7E804621C1B00
+- expected_values:
+    EQUINOX_EOP_CALC: 220
+  response: 7E804621C1B37
