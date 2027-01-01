@@ -1,0 +1,5 @@
+command_id: 241.641.224008|f=-2024
+test_cases:
+- expected_values:
+    EQUINOX_TID_RL: 3228698104
+  response: 64107624008C07205F8
